@@ -10,8 +10,10 @@ cachyOS
 Tiene diseño muy basico pero hermoso y se perzonaliza al gusto desde su configuracion
 Trae Cola de canciones integrada con un limete de cola de 35 por cada cancion 
 tiene tambien su lista de playlist algo muy improvisada y su secion de letra de canciones q hasta el momento no dectecta las letras y toca colocarlas manualmente algo q se arreglara en una proxima actualizacion
-# Tiene su propio instalador de dependencias y su sistema de actualizaciones propio como dato importante y ultimo
+y su modo mini 
+Tiene su propio instalador de dependencias y su sistema de actualizaciones propio como dato importante y ultimo
 
+.
 # Errores q se pueden encontrar
 Fue testeada en kde plasma hasta el momento sin errores
 y en arch,cachyOS asi q no se si abra mas errores en otros temas de escritorio
